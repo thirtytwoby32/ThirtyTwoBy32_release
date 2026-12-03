@@ -1,13 +1,25 @@
 
 Change Log
 
+26.5
+ - Added ability to copy/paste (Ctrl-C/Ctrl-V) one or more elements from one canvas to another.
+   Copy/Paste is available on the mouse right click context menu as well.  Elements are pasted in
+   place where the mouse pointer is located.
+ - Added ability to delete a layout, use new toolbar button or File menu.
+ - Added ability to right click on a layout name, you can rename it or open the directory where
+   it is saved.
+ - Updated toolbar icons.
+ - Cleaned up right click context menu for all elements, correct rotation options are now shown
+   for the elemnts.
+
 26.4
- - Change repeat keys from + / - keys to arrows, backspace key removes the added element
- - Now allow for all elements to be repeated
- - Allow you to select any element on the canvas and repeat it
- - Added ability to add a label to the plate elements, right click and select Add Label
- - Added dialog to show the change log on startup and in the Help menu
- - Added feature to realign table to grid in Table Definition view
+ - Change repeat keys from + / - keys to arrows, backspace key removes the added element.
+ - Now allow ALL elements to be repeated, select element on canvas and use cursor keys to
+   repeat it.
+ - Added ability to add a label to the plate elements, right click and select Add/Edit Label.
+ - Added dialog to show the change log on startup and in the Help menu.
+ - Added feature to realign table to grid in Table Definition view, click the toolbar button
+   and follow instruction.
 
 26.3
  - Add 6 stud road plates 
