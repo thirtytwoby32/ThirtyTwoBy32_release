@@ -1,8 +1,21 @@
 
 Change Log
 
+26.6
+ - Tune up copy/paste, copy was slow due to the mechanics of how it was done.
+ - Add Edit menu to the main window, this menu contains the copy/paste and delete options.
+   Paste can be done from context menu on table, elements will be pasted in place where
+   the mouse pointer is located.
+   Paste from the Edit menu will paste in the center of the table.
+ - Fix bug where track element was not rotating correctly for 90 degrees, this was a
+   regression bug from 26.5.
+ - Fix bug where rotating an elment then unrotating and element would cause the element
+   to move to a different positon when snaping was greater tham 1.
+ - Added elemets: Apple Tree House, Lakeside Lodge, Open Freight Wagon, Passenger Wagon,
+   and Caboose.
+
 26.5
- - Added ability to copy/paste (Ctrl-C/Ctrl-V) one or more elements from one canvas to another.
+ - Added ability to copy/paste (Ctrl-C/Ctrl-V) one or more elements from one table to another.
    Copy/Paste is available on the mouse right click context menu as well.  Elements are pasted in
    place where the mouse pointer is located.
  - Added ability to delete a layout, use new toolbar button or File menu.
@@ -14,7 +27,7 @@ Change Log
 
 26.4
  - Change repeat keys from + / - keys to arrows, backspace key removes the added element.
- - Now allow ALL elements to be repeated, select element on canvas and use cursor keys to
+ - Now allow ALL elements to be repeated, select element on the table and use cursor keys to
    repeat it.
  - Added ability to add a label to the plate elements, right click and select Add/Edit Label.
  - Added dialog to show the change log on startup and in the Help menu.
