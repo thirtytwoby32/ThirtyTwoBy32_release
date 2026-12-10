@@ -9,9 +9,9 @@ Change Log
    Paste from the Edit menu will paste in the center of the table.
  - Fix bug where track element was not rotating correctly for 90 degrees, this was a
    regression bug from 26.5.
- - Fix bug where rotating an elment then unrotating and element would cause the element
-   to move to a different positon when snaping was greater tham 1.
- - Added elemets: Apple Tree House, Lakeside Lodge, Open Freight Wagon, Passenger Wagon,
+ - Fix bug where rotating an element then un-rotating and element would cause the element
+   to move to a different position when snaping was greater than 1.
+ - Added elements: Apple Tree House, Lakeside Lodge, Open Freight Wagon, Passenger Wagon,
    and Caboose.
 
 26.5
