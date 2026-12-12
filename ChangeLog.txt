@@ -2,13 +2,13 @@
 Change Log
 
 26.7
- - Export schedule to fixed format text file or spreadsheet format (CSV) file.
-   New keyboard keys to add track rapidly.  S for straight track, C for curve track, L for Left Switch,
-   R for Right Switch, and X for Cross Track.
-   The Cross Track is only added from the keyboard if the prior track is also 9 volt. Note that you can
-   drag in the Cross Track any time.
+ - Added Export to Element Schedule to export fixed format text file or spreadsheet format
+   (CSV) file.
+ - New keyboard keys to add track rapidly.  S for straight track, C for curve track,
+   L for Left Switch, R for Right Switch, and X for Cross Track.
+   The Cross Track is only added from the keyboard if the prior track is also 9 volt. Note that
+   you can drag in the Cross Track at anytime.
  - Track rotate keys have been changed to Ctrl-R to Ctrl+Shift+R.
- - Added Text and CSV exporting to Element Schedule for local editing.
 
 26.6
  - Tune up copy/paste, copy was slow due to the mechanics of how it was done.
