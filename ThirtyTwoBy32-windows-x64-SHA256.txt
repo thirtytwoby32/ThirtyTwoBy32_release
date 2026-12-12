@@ -1,1 +1,1 @@
-60cdfc068b2f2d26a88e026935d7f9c91886e20e36e9e7fc3c42c796264a92d2  ThirtyTwoBy32-26.6-windows-x64-setup.exe
+6da61d375c8f195e42acc1b898605b15e969733c3c5dd37da973c66df62779c9  ThirtyTwoBy32-26.7-windows-x64-setup.exe
