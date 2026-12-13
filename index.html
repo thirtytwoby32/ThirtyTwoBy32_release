@@ -100,18 +100,32 @@
     </section>
 
     <section aria-labelledby="linux-heading">
-      <h2 id="linux-heading">Linux</h2>
-      <p>Available in the Linux app store, or download directly here.</p>
+      <h2 id="linux-heading">Ubuntu Linux</h2>
+      <p>Available in the Snap Store, or download directly here.</p>
       <ul>
         <li>
-          <a href="https://github.com/thirtytwoby32/ThirtyTwoBy32_release/releases/latest/download/thirtytwoby32_amd64.snap" download>Linux (AMD64 Snap)</a>
-          <a class="checksum" href="https://github.com/thirtytwoby32/ThirtyTwoBy32_release/releases/latest/download/thirtytwoby32_amd64.snap.sha256" download aria-label="Download SHA-256 checksum for Linux (AMD64 Snap)">SHA-256 checksum</a>
+          <a href="https://github.com/thirtytwoby32/ThirtyTwoBy32_release/releases/latest/download/thirtytwoby32_amd64.snap" download>Ubuntu Linux (AMD64 Snap)</a>
+          <a class="checksum" href="https://github.com/thirtytwoby32/ThirtyTwoBy32_release/releases/latest/download/thirtytwoby32_amd64.snap.sha256" download aria-label="Download SHA-256 checksum for Ubuntu Linux (AMD64 Snap)">SHA-256 checksum</a>
         </li>
       </ul>
       <p>To verify the download, save the checksum file in the same folder as the Snap and open a terminal in that folder. Run:</p>
       <p><code>sha256sum -c thirtytwoby32_amd64.snap.sha256</code></p>
-      <p>To install the Snap, open download folder in a terminal and run</p>
+      <p>To install the Snap, run this command in the same folder.</p>
       <p><code>sudo snap install --dangerous ./thirtytwoby32_amd64.snap</code></p>
+    </section>
+
+    <section aria-labelledby="mint-heading">
+      <h2 id="mint-heading">Mint Linux</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/thirtytwoby32/ThirtyTwoBy32_release/releases/latest/download/ThirtyTwoBy32.flatpak" download>Mint Linux (Flatpak)</a>
+          <a class="checksum" href="https://github.com/thirtytwoby32/ThirtyTwoBy32_release/releases/latest/download/ThirtyTwoBy32.flatpak.sha256" download aria-label="Download SHA-256 checksum for Mint Linux (Flatpak)">SHA-256 checksum</a>
+        </li>
+      </ul>
+      <p>To verify the download, save the checksum file in the same folder as the Flatpak and open a terminal in that folder. Run:</p>
+      <p><code>sha256sum -c ThirtyTwoBy32.flatpak.sha256</code></p>
+      <p>To install the Flatpak, run this command in the same folder.</p>
+      <p><code>flatpak install --user ./ThirtyTwoBy32.flatpak</code></p>
     </section>
 
   </main>
