@@ -1,6 +1,16 @@
 
 Change Log
 
+26.8
+ - Fixed bug opening saved layouts containing elements rotated to custom angles, such as 45 degrees.
+   Element positions, rotations, and labels are preserved when reopening.
+ - Elements fully outside the table work area are now excluded from the Element Schedule,
+   totals, printing, and text/CSV exports. Partly overlapping elements remain included.
+ - Plate labels are now appended to element names in the Element Schedule, including
+   printing and text/CSV exports. Plates with different labels are listed separately.
+ - Context menus now show the keyboard shortcuts for Copy, Paste, Undo, Redo, and Delete.
+
+
 26.7
  - Added Export to Element Schedule to export fixed format text file or spreadsheet format
    (CSV) file.
