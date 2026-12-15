@@ -10,7 +10,6 @@ Change Log
    printing and text/CSV exports. Plates with different labels are listed separately.
  - Context menus now show the keyboard shortcuts for Copy, Paste, Undo, Redo, and Delete.
 
-
 26.7
  - Added Export to Element Schedule to export fixed format text file or spreadsheet format
    (CSV) file.
