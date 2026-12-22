@@ -1,14 +1,24 @@
-
-Change Log
+26.9
+ - The Update dialog has been expanded to show application and element updates.
+ - Added the Available Element Sets dialog to download optional elements from
+   GitHub.
+ - Added elements no longer need the application restarted to become available.
+   Elements downloaded from GitHub are automatically added to the available
+   elements list.
+ - The View menu now has a Refresh Available Elements option to reload available
+   elements from disk.
 
 26.8
- - Fixed bug opening saved layouts containing elements rotated to custom angles, such as 45 degrees.
+ - Fixed bug opening saved layouts containing elements rotated to custom angles,
+   such as 45 degrees.
    Element positions, rotations, and labels are preserved when reopening.
- - Elements fully outside the table work area are now excluded from the Element Schedule,
-   totals, printing, and text/CSV exports. Partly overlapping elements remain included.
+ - Elements fully outside the table work area are now excluded from the Element
+   Schedule, totals, printing, and text/CSV exports. Partly overlapping elements
+   remain included.
  - Plate labels are now appended to element names in the Element Schedule, including
    printing and text/CSV exports. Plates with different labels are listed separately.
- - Context menus now show the keyboard shortcuts for Copy, Paste, Undo, Redo, and Delete.
+ - Context menus now show the keyboard shortcuts for Copy, Paste, Undo, Redo, and
+   Delete.
 
 26.7
  - Added Export to Element Schedule to export fixed format text file or spreadsheet format
